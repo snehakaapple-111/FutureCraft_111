@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-glass: rgb(255 255 255 / 0.75);
+  --color-glass-border: rgb(0 0 0 / 0.1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 32px -4px rgb(0 0 0 / 0.1), 
+              0 2px 12px -2px rgb(0 0 0 / 0.05);
+  backdrop-filter: blur(24px);
+}
+
+.dark .glass-card {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0);
+}
